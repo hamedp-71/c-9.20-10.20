@@ -127,7 +127,7 @@ proxies:
       host: rss.worldoftanks.com
       mode: auto
     client-fingerprint: chrome
-  - name: Kansas City via Istanbul · IPv4
+  - name: وحید
     type: vless
     server: 87.120.106.147
     port: 443
@@ -211,7 +211,7 @@ proxy-groups:
       - Kansas City via Istanbul · IPv6
       - Kansas City via Virginia · Domain
       - Kansas City via Virginia · IPv6
-      - Kansas City via Istanbul · IPv4
+      - وحید
       - Kansas City via Virginia · IPv4
       - "Kansas City via Istanbul · Domain #2"
       - "Kansas City via Istanbul · Domain #3"
@@ -227,7 +227,7 @@ proxy-groups:
       - Kansas City via Istanbul · IPv6
       - Kansas City via Virginia · Domain
       - Kansas City via Virginia · IPv6
-      - Kansas City via Istanbul · IPv4
+      - وحید
       - Kansas City via Virginia · IPv4
       - "Kansas City via Istanbul · Domain #2"
       - "Kansas City via Istanbul · Domain #3"
