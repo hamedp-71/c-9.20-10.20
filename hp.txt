@@ -203,33 +203,88 @@ proxies:
       host: liggo.love
       mode: auto
     client-fingerprint: chrome
-proxy-groups:
-  - name: ⚡ Auto (fastest)
+
+  - name: "🚀 انتخاب خودکار (بهترین)"
     type: url-test
     proxies:
-      - Kansas City via Istanbul · Domain
-      - Kansas City via Istanbul · IPv6
-      - Kansas City via Virginia · Domain
-      - Kansas City via Virginia · IPv6
+      - hp · Domain
+      - hp · IP
+      - hp · D
+      - hp · IPv6
       - وحید
-      - Kansas City via Virginia · IPv4
-      - "Kansas City via Istanbul · Domain #2"
-      - "Kansas City via Istanbul · Domain #3"
-    url: https://www.gstatic.com/generate_204
+      - مهتی
+      - ممی
+      - امین
+
+proxy-groups:
+  - name: "🌐 گلوبال"
+    url: "http://www.gstatic.com/generate_204"
     interval: 300
+    timeout: 5000
+    max-failed-times: 2
     tolerance: 50
     lazy: true
-  - name: FreeSocks
     type: select
     proxies:
-      - ⚡ Auto (fastest)
-      - Kansas City via Istanbul · Domain
-      - Kansas City via Istanbul · IPv6
-      - Kansas City via Virginia · Domain
-      - Kansas City via Virginia · IPv6
+      - "🚀 انتخاب خودکار (بهترین)"
+      - hp · Domain
+      - hp · IP
+      - hp · D
+      - hp · IPv6
       - وحید
-      - Kansas City via Virginia · IPv4
-      - "Kansas City via Istanbul · Domain #2"
-      - "Kansas City via Istanbul · Domain #3"
+      - مهتی
+      - ممی
+      - امین
+
+rule-providers:
+  ir:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/ir.txt"
+    path: "./ruleset/ir.txt"
+    interval: 86400
+  ir-cidr:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/ircidr.txt"
+    path: "./ruleset/ir-cidr.txt"
+    interval: 86400
+  malware:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/malware.txt"
+    path: "./ruleset/malware.txt"
+    interval: 86400
+  phishing:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/phishing.txt"
+    path: "./ruleset/phishing.txt"
+    interval: 86400
+  cryptominers:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/cryptominers.txt"
+    path: "./ruleset/cryptominers.txt"
+    interval: 86400
+  ads:
+    type: http
+    format: text
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Chocolate4U/Iran-clash-rules/release/ads.txt"
+    path: "./ruleset/ads.txt"
+    interval: 86400
+
 rules:
-  - MATCH,FreeSocks
+  - RULE-SET,ir,DIRECT
+  - RULE-SET,ir-cidr,DIRECT
+  - RULE-SET,malware,REJECT
+  - RULE-SET,phishing,REJECT
+  - RULE-SET,cryptominers,REJECT
+  - RULE-SET,ads,REJECT
+  - MATCH,🌐 گلوبال
