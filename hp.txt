@@ -211,7 +211,7 @@ proxy-groups:
     timeout: 5000
     max-failed-times: 2
     tolerance: 50
-    lazy: true
+    lazy: false
     type: select
     proxies:
       - "🚀 انتخاب خودکار (بهترین)"
