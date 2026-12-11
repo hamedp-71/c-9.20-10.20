@@ -205,18 +205,6 @@ proxies:
     client-fingerprint: chrome
 
 proxy-groups:
-  - name: "🚀 انتخاب خودکار (بهترین)"
-    type: url-test
-    proxies:
-      - hp · Domain
-      - hp · IP
-      - hp · D
-      - hp · IPv6
-      - وحید
-      - مهتی
-      - ممی
-      - امین
-
   - name: "🌐 گلوبال"
     url: "http://www.gstatic.com/generate_204"
     interval: 300
@@ -235,6 +223,19 @@ proxy-groups:
       - مهتی
       - ممی
       - امین
+
+  - name: "🚀 انتخاب خودکار (بهترین)"
+    type: url-test
+    proxies:
+      - hp · Domain
+      - hp · IP
+      - hp · D
+      - hp · IPv6
+      - وحید
+      - مهتی
+      - ممی
+      - امین
+
 
 rule-providers:
   ir:
