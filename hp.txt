@@ -51,7 +51,7 @@ dns:
     - "*.ipv6.microsoft.com"
     - speedtest.cros.wr.pvp.net
 proxies:
-  - name: Kansas City via Istanbul · Domain
+  - name: hp · Domain
     type: vless
     server: homestead-walloping.sports-streams.org
     port: 443
@@ -70,7 +70,7 @@ proxies:
       host: challenge.worldoftanks.eu
       mode: auto
     client-fingerprint: chrome
-  - name: Kansas City via Istanbul · IPv6
+  - name: hp · IP
     type: vless
     server: 2a03:90c0:162:1::455
     port: 443
@@ -89,7 +89,7 @@ proxies:
       host: challenge.worldoftanks.eu
       mode: auto
     client-fingerprint: chrome
-  - name: Kansas City via Virginia · Domain
+  - name: hp · D
     type: vless
     server: coughed-gongs.freevideochats.org
     port: 443
@@ -108,7 +108,7 @@ proxies:
       host: rss.worldoftanks.com
       mode: auto
     client-fingerprint: chrome
-  - name: Kansas City via Virginia · IPv6
+  - name: hp · IPv6
     type: vless
     server: 2a03:90c0:32:1::20
     port: 443
@@ -146,7 +146,7 @@ proxies:
       host: challenge.worldoftanks.eu
       mode: auto
     client-fingerprint: chrome
-  - name: Kansas City via Virginia · IPv4
+  - name: مهتی
     type: vless
     server: 5.8.93.203
     port: 443
@@ -165,7 +165,7 @@ proxies:
       host: rss.worldoftanks.com
       mode: auto
     client-fingerprint: chrome
-  - name: "Kansas City via Istanbul · Domain #2"
+  - name: ممی
     type: vless
     server: homestead-walloping.sports-streams.org
     port: 443
@@ -184,7 +184,7 @@ proxies:
       host: blog.worldoftanks.eu
       mode: auto
     client-fingerprint: chrome
-  - name: "Kansas City via Istanbul · Domain #3"
+  - name: امین
     type: vless
     server: homestead-walloping.sports-streams.org
     port: 443
